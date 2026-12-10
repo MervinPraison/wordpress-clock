@@ -2,9 +2,10 @@
 Contributors: mervinpraison
 Donate link: https://mer.vin
 Tags: clock, widget, shortcode, analog, digital
-Requires at least: 4.0
-Tested up to: 6.8
-Stable tag: 2.3
+Requires at least: 5.0
+Tested up to: 7.2
+Requires PHP: 7.4
+Stable tag: 2.3.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -16,14 +17,14 @@ Live Clock Widget provides a beautiful, modern clock display for your website. C
 
 **Key Features:**
 
-* 🕐 **Analog Clock** - Beautiful circular clock with smooth animations
-* 🔢 **Digital Clock** - Modern digital display with date
-* 📱 **Fully Responsive** - Works perfectly on all devices
-* 🎨 **Modern Design** - Gradient backgrounds and smooth animations
-* ⚡ **No Flash** - Pure JavaScript and CSS (Flash removed in v2.0)
-* 🔒 **Secure** - All output properly escaped and sanitized
-* 🌐 **Translation Ready** - Full i18n support
-* ⚙️ **Easy Customization** - Adjustable size and type
+* **Analog Clock** - Beautiful circular clock with smooth animations
+* **Digital Clock** - Modern digital display with date
+* **Fully Responsive** - Works perfectly on all devices
+* **Modern Design** - Gradient backgrounds and smooth animations
+* **No Flash** - Pure JavaScript and CSS (Flash removed in v2.0)
+* **Secure** - All output properly escaped and sanitized
+* **Translation Ready** - Full i18n support
+* **Easy Customization** - Adjustable size and type
 
 **Usage:**
 
@@ -50,7 +51,7 @@ Use `[wpclock]` for a default analog clock, or customize it:
 = How do I add it as a widget? =
 
 1. Go to Appearance > Widgets
-2. Find "WordPress Clock" widget
+2. Find "Live Clock Widget"
 3. Drag it to your desired sidebar
 4. Configure the title, type, and size
 5. Save
@@ -82,6 +83,12 @@ Absolutely! The clock automatically adjusts to different screen sizes.
 
 == Changelog ==
 
+= 2.3.1 =
+* Compatibility: Tested up to WordPress 7.2 and PHP 7.4–8.5
+* Security: Added direct-access `ABSPATH` guard, strict `type` allowlist validation, and `wp_kses_post()` widget output escaping
+* Packaging: Removed legacy unused `swf/clock.swf`, `.DS_Store`, and `.vscode/` files and added `.distignore`
+* Improved: Added `WORDPRESS_CLOCK_VERSION` constant for asset cache busting and `wp_unique_id()` for clock element IDs
+
 = 2.3 =
 * **CRITICAL:** Fixed text domain to match plugin slug (wordpress-clock)
 * Removed Domain Path header (not needed for WordPress.org plugins)
@@ -112,7 +119,7 @@ Absolutely! The clock automatically adjusts to different screen sizes.
 * Improved: Shortcode with type and size parameters
 * Improved: Translation ready with text domain
 * Improved: WordPress 6.8 compatibility
-* Fixed: Plugin name typo (Worpress → WordPress)
+* Fixed: Plugin name typo (Worpress -> WordPress)
 * Fixed: Deprecated widget registration method
 * Fixed: Hardcoded HTTP URLs
 * Fixed: External CDN dependency removed
@@ -124,6 +131,9 @@ Absolutely! The clock automatically adjusts to different screen sizes.
 * Initial release with Flash clock
 
 == Upgrade Notice ==
+
+= 2.3.1 =
+WordPress 7.2 and PHP 8.5 compatibility, security hardening, and removal of legacy Flash/OS artifacts.
 
 = 2.1 =
 CRITICAL: Plugin renamed to comply with WordPress trademark guidelines. Update immediately to avoid closure.
